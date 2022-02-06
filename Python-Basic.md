@@ -12,4 +12,4 @@
 ### 연산자 
 - / : floating 몫 리턴
 - // : int 몫 리턴 
-- if 0 <= english <= 100 :   -> 비교연산자 가능 
+- if 0 <= english <= 100 :
