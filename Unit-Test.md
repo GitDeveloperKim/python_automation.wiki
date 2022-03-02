@@ -3,4 +3,5 @@
 [unittest](https://wikidocs.net/16107)  
 [unittest blog](https://www.daleseo.com/python-unittest-testcase/)  
 [coverage](https://lsjsj92.tistory.com/574)  
-[unittest.mock](https://docs.python.org/ko/3/library/unittest.mock-examples.html)
+[unittest.mock](https://docs.python.org/ko/3/library/unittest.mock-examples.html)  
+[pytest doc](https://docs.pytest.org/en/7.0.x/)  
