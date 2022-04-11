@@ -1,4 +1,6 @@
-
+### remote 
+git remote add [단축이름] [url]  
+  
 ### branch 관련 명령어
 로컬에서 branch를 생성하고 원격 저장소에 동기화  
 git branch [브랜치명] : 생성  
