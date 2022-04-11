@@ -1,4 +1,4 @@
-### remote 
+### remote 관련 명령어  
 git remote add [단축이름] [url]  
   
 ### branch 관련 명령어
