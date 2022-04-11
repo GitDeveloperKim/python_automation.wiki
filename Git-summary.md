@@ -14,3 +14,6 @@ git branch origin [브랜치명] : 로컬에 만든 branch 원격 저장소에 �
 git branch --set-upstream-to origin/[브랜치명] : branch local remote 연동  
 git branch -a : 모든 브랜치 확인  
 git branch -d [브랜치명] : branch 삭제  
+
+### push 관련 명령어 
+git push [remote] [branch] : push 하기  
