@@ -1,3 +1,7 @@
+### commit 관련 명령어 
+git commit -m "commit message" : commit시 message 입력  
+git commit -am "commit message" : add 하면서 message 입력 후 commit  
+
 ### remote 관련 명령어  
 git remote add [단축이름] [url]  
   
