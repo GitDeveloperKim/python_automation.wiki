@@ -11,3 +11,18 @@
 
 ### 명령어 
 python -m unittest -v TestCalculator.py  
+
+### unittest 
+
+### mock 
+<pre><code>from unittest.mock import MagicMock
+
+class testClass():
+    def method(parameter_list):
+        pass
+
+test_class = testClass()
+test_class.method = MagicMock(return_value=10)
+test = test_class.method(1, 2, 3, key='value')
+print(test)
+</code></pre>  
