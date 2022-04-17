@@ -8,6 +8,7 @@
 [pytest doc](https://docs.pytest.org/en/7.0.x/)  
 파이썬 단위 테스트에 대한 개념 블로그 [link](https://www.daleseo.com/python-unittest-testcase/)  
 목에 대한 개념 블로그 [link](https://www.daleseo.com/python-unittest-mock/)
+mock 패치에 대한 블로그 [link](https://www.daleseo.com/python-unittest-mock-patch/)
 
 ### 명령어 
 python -m unittest -v TestCalculator.py  
