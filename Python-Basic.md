@@ -1,3 +1,7 @@
+## 스타일 가이드 
+[pep8](https://kongdols-room.tistory.com/18)  
+
+## 개발 문법 정리
 ### input 
 - input().split() 
 
