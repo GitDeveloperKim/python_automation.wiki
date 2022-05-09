@@ -1,3 +1,10 @@
+## 개념 정리
+### fast-forward
+-TBD
+### rebase
+-TBD
+
+## 명령어 정리
 ### commit 관련 명령어 
 git commit -m "commit message" : commit시 message 입력  
 git commit -am "commit message" : add 하면서 message 입력 후 commit  
