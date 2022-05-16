@@ -4,6 +4,7 @@
 [unittest](https://wikidocs.net/16107)  
 [unittest blog](https://www.daleseo.com/python-unittest-testcase/)  
 [coverage](https://lsjsj92.tistory.com/574)  
+[coverage.py](https://coverage.readthedocs.io/en/6.3.2/cmd.html#html-annotation-coverage-html)  
 [unittest.mock](https://docs.python.org/ko/3/library/unittest.mock-examples.html)  
 [pytest doc](https://docs.pytest.org/en/7.0.x/)  
 파이썬 단위 테스트에 대한 개념 블로그 [link](https://www.daleseo.com/python-unittest-testcase/)  
