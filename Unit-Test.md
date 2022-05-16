@@ -17,6 +17,8 @@ mock 패치에 대한 블로그 [link](https://www.daleseo.com/python-unittest-m
 1. 단위테스트  
 python -m unittest -v TestCalculator.py  
 2. 커버리지  
+coverage report  
+coverage html  
 coverage run --source=src --omit="./test/Test_*" -m unittest discover .\test\Test*.py
 
 ### unittest 
