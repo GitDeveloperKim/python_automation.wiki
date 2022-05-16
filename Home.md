@@ -4,6 +4,7 @@ Welcome to the python_automation wiki!
 [pep-8번역](https://zerosheepmoo.github.io/pep8-in-korean/doc/introduction.html)
 
 ## 패키지 관리하기 
+[refer](https://itholic.github.io/python-requirements/)
 ### 설치된 패키지 확인 
 - pip list 
 
@@ -12,3 +13,4 @@ Welcome to the python_automation wiki!
 
 ### requirements.txt 파일로 부터 설치하기 
 - pip install -r requirements.txt
+
