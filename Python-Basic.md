@@ -1,3 +1,6 @@
+## 점프 투 파이썬 
+[blog](https://wikidocs.net/book/1)
+
 ## 스타일 가이드 
 [pep8](https://kongdols-room.tistory.com/18)  
 
