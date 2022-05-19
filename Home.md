@@ -14,5 +14,5 @@ Welcome to the python_automation wiki!
 ### requirements.txt 파일로 부터 설치하기 
 - pip install -r requirements.txt
 
-### 주피터 노트북 사용하기 
+## 주피터 노트북 사용하기 
 [link](https://dojang.io/mod/page/view.php?id=2457)  
