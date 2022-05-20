@@ -1,4 +1,6 @@
-
+## Test 용어 정리 
+[link](https://smart-factory-lee-joon-ho.tistory.com/76)
+## unittest 관련 document 
 [unittest official doc](https://docs.python.org/3/library/unittest.html)  
 [unittest official korean](https://docs.python.org/ko/3/library/unittest.html)  
 [unittest](https://wikidocs.net/16107)  
