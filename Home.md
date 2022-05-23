@@ -20,4 +20,7 @@ Welcome to the python_automation wiki!
 ## pylint 설정하기 
 pip install pylint  
 pylint source.py  
-[link](https://yongbba.tistory.com/31)
+[link](https://yongbba.tistory.com/31)  
+
+## black 설정하기 
+[reference](https://black.readthedocs.io/en/stable/)
