@@ -16,3 +16,8 @@ Welcome to the python_automation wiki!
 
 ## 주피터 노트북 사용하기 
 [link](https://dojang.io/mod/page/view.php?id=2457)  
+
+## pylint 설정하기 
+pip install pylint  
+pylint source.py  
+[link](https://yongbba.tistory.com/31)
