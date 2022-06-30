@@ -13,8 +13,8 @@ url = QTEST_URL
 driver.get(url)
 
 driver.implicitly_wait(3)
-driver.find_element_by_id("userName").send_keys("ys88sem.kim@samsung.com")
-driver.find_element_by_id("password").send_keys("asdf21401074")
+driver.find_element_by_id("userName").send_keys("id 입력")
+driver.find_element_by_id("password").send_keys("pwd 입력")
 driver.find_element_by_id("loginButton").click()
 driver.implicitly_wait(3)
 driver.get_screenshot_as_file("login_capture.png")
