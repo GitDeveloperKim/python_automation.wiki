@@ -4,6 +4,7 @@
 - [link](https://chromedriver.chromium.org/downloads)
 
 ## 사용법 
+- [사용법](https://pythondocs.net/selenium/%EC%85%80%EB%A0%88%EB%8B%88%EC%9B%80-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95/)
 - 로그인 하기 
 <pre><code> from selenium import webdriver
 
@@ -19,3 +20,4 @@ driver.find_element_by_id("loginButton").click()
 driver.implicitly_wait(3)
 driver.get_screenshot_as_file("login_capture.png")
 </code></pre>
+
