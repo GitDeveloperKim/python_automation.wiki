@@ -1,5 +1,6 @@
 ## Test 용어 정리 
-[link](https://smart-factory-lee-joon-ho.tistory.com/76)
+[link](https://smart-factory-lee-joon-ho.tistory.com/76)  
+smoke test - 본격적인 테스트 수행에 앞서 구축된 환경에서 테스트가 가능한지 판단하기 위한 테스트 (빌드테스트)  
 ## unittest 관련 document 
 [unittest official doc](https://docs.python.org/3/library/unittest.html)  
 [unittest official korean](https://docs.python.org/ko/3/library/unittest.html)  
