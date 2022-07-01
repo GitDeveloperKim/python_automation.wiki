@@ -2,6 +2,7 @@
 - [link](https://smart-factory-lee-joon-ho.tistory.com/76)  
 - smoke test : 본격적인 테스트 수행에 앞서 구축된 환경에서 테스트가 가능한지 판단하기 위한 테스트 (빌드테스트)  
 - sanity test : 작은 변화들이 코드나 기능상에 이슈를 만들었는지를 확인하기 위한 테스트  
+- canary test : 새로 개발한 sw 버전으로 모든 사용자가 한번에 넘어오는 것이 아니라 이전 버전과 혼용해서 사용하는 방식  
 ## unittest 관련 document 
 [unittest official doc](https://docs.python.org/3/library/unittest.html)  
 [unittest official korean](https://docs.python.org/ko/3/library/unittest.html)  
