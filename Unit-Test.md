@@ -28,6 +28,7 @@ coverage html
 coverage run --source=src --omit="./test/Test_*" -m unittest discover .\test\Test*.py
 
 ### unittest 
+- exception(divide by zero) 사용하기 : [stackoverflow](https://stackoverflow.com/questions/37523225/why-doesnt-pythons-unittest-assertraises-raise-an-error-here)
 
 ### mock 
 <pre><code>from unittest.mock import MagicMock
