@@ -5,6 +5,9 @@
 [pep8](https://kongdols-room.tistory.com/18)  
 [formatter_black_doc](https://black.readthedocs.io/en/stable/)
 
+## 변수 타입 확인 방법 (str)
+- [link](https://appia.tistory.com/416)
+
 ## 개발 문법 정리
 ### input 
 - input().split() 
